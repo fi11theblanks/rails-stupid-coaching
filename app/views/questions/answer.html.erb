@@ -1,0 +1,9 @@
+<form action="/answer" data-turbo="false" method="get">
+  <label for="question">Want to say something else?</label>
+  <input type="text" id="question" name="question">
+  <input type="submit" value="Ask!">
+</form>
+<p>You ask:
+   <%= @question %> </p>
+<p>Coach replies:
+   <%= @answer %> </p>

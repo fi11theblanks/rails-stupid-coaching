@@ -8,3 +8,21 @@
  *
  * Consider organizing styles into separate files for maintainability.
  */
+form {
+  background-color: #ffc76e;
+  font-family: sans-serif;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  border-style: double;
+  border-width: 10px;
+  border-radius: 30px;
+  border-inline: 10px;
+
+}
+p {
+  background-color:  palevioletred;
+  text-align: center;
+  border-radius: 50;
+  border: #ffc76e;
+}
